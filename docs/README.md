@@ -8,6 +8,7 @@ Use the parent `../docs` directory only when this repo is checked out inside the
 repository.
 
 ## Documents
+- `development-workflow.md`: runtime selection, deployment, USB diagnostics and task-based development guidance.
 - `firmware-architecture.md`: Pico runtime structure and module ownership.
 - `micropython-to-cpp-migration-audit.md`: parity audit and migration gap list
   between the active MicroPython runtime and the staged Pico SDK / C++ runtime.
@@ -39,9 +40,7 @@ the parent `../../docs/assets` tree when this repo is checked out inside
 `ai-robot`.
 
 ## Parent Context
-When available, read:
-- `../../docs/overview/current-architecture.md`
-- `../../docs/interfaces/command-protocol.md`
-- `../../docs/interfaces/telemetry-protocol.md`
-- `../../docs/electrical/wiring-and-pinout.md`
-- `../../docs/verification/known-issues-and-open-questions.md`
+
+When integrated, follow `../../AGENTS.md` for task-dependent shared references.
+Load protocol, wiring and hardware records when the task depends on them rather
+than rereading the entire parent documentation set for every local change.
